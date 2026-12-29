@@ -238,13 +238,13 @@
             }
 
             saveData() {
-                sessionStorage.setItem('Budget', this.budget.toString());
-                sessionStorage.setItem('Expenses', JSON.stringify(this.expenses));
+                localStorage.setItem('Budget', this.budget.toString());
+                localStorage.setItem('Expenses', JSON.stringify(this.expenses));
             }
 
             loadData() {
-                const savedBudget = sessionStorage.getItem('Budget');
-                const savedExpenses = sessionStorage.getItem('Expenses');
+                const savedBudget = localStorage.getItem('Budget');
+                const savedExpenses = localStorage.getItem('Expenses');
 
                 if (savedBudget) {
                     this.budget = parseFloat(savedBudget) || 0;
